@@ -1,0 +1,14 @@
+
+train: /Users/alexlyk/Desktop/CV/YoloV8_self_tracking/dataset/train/images
+val: /Users/alexlyk/Desktop/CV/YoloV8_self_tracking/dataset/valid/images
+test: /Users/alexlyk/Desktop/CV/YoloV8_self_tracking/dataset/test/images
+
+nc: 8
+names: ['Bear', 'Cheetah', 'Elephant', 'Hyena', 'Lion', 'Rhinosauras', 'Tiger', 'Wild_Boar']
+
+roboflow:
+  workspace: psm-g8de2
+  project: wildlife-detection-xd6ml
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/psm-g8de2/wildlife-detection-xd6ml/dataset/3
